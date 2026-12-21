@@ -20,12 +20,13 @@ with `,IsolateApps`; no `httpRuntime targetFramework` (legacy Framework20SP1 cry
 
 ## Tasks
 
-- T1 — S2,S3,S5 — ticket reader (plain keys and IsolateApps-derived keys, expiry) + endpoint + tests — inline — commit: pending
-- T2 — S4,S5 — Dockerfile, compose, .env example, README deploy/rollback notes — inline — commit: pending
-- T3 — S2,S3,S5 — independent verification (Risk: item 2, authentication) — gentle-ai-verify — pending
+- T1 — S2,S3,S5 — ticket reader (plain keys and IsolateApps-derived keys, expiry) + endpoint + tests — inline — commit: f0e1e28
+- T2 — S4,S5 — Dockerfile, compose, .env example, README deploy/rollback notes — inline — commit: f0e1e28
+- T3 — S2,S3,S5 — independent verification (Risk: item 2, authentication) — gentle-ai-verify — running
 - T4 — S6 — deploy (VPS secret, container, Caddy, Cloudflare rule, smoke with Maxi) — blocked on Maxi's OK
 
 ## Log
 
 - L1 — User request: prompt `/home/max/.herdr/prompts/core-509-login-compartido.md` (root intercom 01a2989f-8e84-766c), task #509, Maxi 21/12: «podriamos montar un contenedor con el net nuevo y aunque sea probar que el sistema de logins si se mantiene creando una ruta en el autogestion?». Decisions: new repo saberes-core; «Ruta real en producción».
 - L2 — 21/12 root: prod IIS app «saberes.com.ar/» virtual path `/`, hash 1320851634. Remote will be saberesterratecnologia/saberes-core (private), root adds it; local commits only meanwhile.
+- L3 — 21/12: T1+T2 in one slice f0e1e28 (568 lines; tests, Dockerfile and docs of one behavior). 19 tests green; local container smoke with random test keys: 302 without cookie, 200 «Hola» with a valid ticket, refuses to start without keys.
