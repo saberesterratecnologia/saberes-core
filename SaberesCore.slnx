@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Saberes.Autogestion/Saberes.Autogestion.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Saberes.Autogestion.Tests/Saberes.Autogestion.Tests.csproj" />
+  </Folder>
+</Solution>

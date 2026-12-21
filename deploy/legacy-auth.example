@@ -1,0 +1,6 @@
+# Copy to /etc/saberes-core/legacy-auth on the server (chmod 600). Values: the CRM machineKey hex keys
+# WITHOUT the ",IsolateApps" suffix. Never commit the real file or paste its values in chat, logs or memory.
+LegacyAuth__ValidationKey=
+LegacyAuth__DecryptionKey=
+# Uncomment to apply the legacy IsolateApps derivation (hash of the IIS app virtual path "/" on the CRM server):
+# LegacyAuth__IsolateAppsPathHash=1320851634

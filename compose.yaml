@@ -1,0 +1,14 @@
+# Production: /opt/saberes-core on the LibreChat VPS, behind Caddy. Only loopback is published.
+services:
+  autogestion:
+    build: .
+    image: saberes-core/autogestion:latest
+    restart: unless-stopped
+    # Server-only file with the CRM machineKey (chmod 600, owned by root, outside the repo).
+    # Format: see deploy/legacy-auth.example.
+    env_file: /etc/saberes-core/legacy-auth
+    ports:
+      - "127.0.0.1:8509:8080"
+    read_only: true
+    tmpfs:
+      - /tmp
