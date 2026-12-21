@@ -23,6 +23,10 @@ Maxi's OK: «Sí, ahora». Keys copied by the root from the production CRM Web.c
 - Rules on `E = (http.host eq "saberes.com.ar" and starts_with(http.request.uri.path, "/autogestion/core-prueba"))`:
   SSL strict `b8e6d53f…`, cache bypass `6d6c207f…`.
 
+## Smoke
+
+- 21/12: Maxi logged in → `ticket Valid` with the IsolateApps variant (hash 1320851634). The plain-key variant is not needed.
+
 ## Rollback
 
 1. Delete Worker route `71488ed9fadb46aaabc97b2fea256e9e` (immediate).
